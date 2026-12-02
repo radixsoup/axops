@@ -1,0 +1,5 @@
+VERSION = "0.1.0"
+SCHEMA = 1
+UPSTREAM = "bfd4e52194aefe38389fa6e670be3738136facb9"
+DECODER = "damiao-1"
+RULES = "1"

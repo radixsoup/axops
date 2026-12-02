@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "asset_id": "SYNTH-OA2-DUAL",
+  "model": "OpenArm 2.0 synthetic partial dual-arm fixture",
+  "revision": "synthetic-1",
+  "interfaces": ["can0", "can1"],
+  "motors": [
+    {
+      "interface": "can0", "subsystem": "right", "joint": "J1", "model": "DM8009",
+      "command_id": "0x01", "response_id": "0x11", "echo_id": 1, "topology_order": 1,
+      "modes": ["mit"],
+      "expectation": {"commands": ["mit", "refresh"], "response_ms": 50, "stale_ms": 150,
+                      "source": "Synthetic fixture timing only"}
+    },
+    {
+      "interface": "can0", "subsystem": "right", "joint": "GRP", "model": "DM4310",
+      "command_id": "0x08", "response_id": "0x18", "echo_id": 8, "topology_order": 2,
+      "modes": ["mit", "posforce"],
+      "expectation": {"commands": ["mit", "posforce", "refresh"], "response_ms": 50, "stale_ms": 150,
+                      "source": "Synthetic fixture timing only"}
+    },
+    {
+      "interface": "can1", "subsystem": "left", "joint": "J1", "model": "DM4310_48V",
+      "command_id": "0x01", "response_id": "0x11", "echo_id": 1, "topology_order": 1,
+      "modes": ["mit"],
+      "expectation": {"commands": ["mit", "refresh"], "response_ms": 50, "stale_ms": 150,
+                      "source": "Synthetic fixture timing only"}
+    }
+  ]
+}

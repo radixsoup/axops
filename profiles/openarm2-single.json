@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "asset_id": "REPLACE-WITH-ASSET-ID",
+  "model": "OpenArm 2.0",
+  "revision": "review-single-1",
+  "profile_source": {
+    "actuator_reference": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/robots/openarm_follower/config_openarm_follower.py",
+    "interface_reference": "https://docs.openarm.dev/tutorial/setup/#can-setup",
+    "note": "Review every bus, type, ID and mode against your asset. Joint numbers here are logical order. No timeout or echo ID assumed."
+  },
+  "interfaces": [
+    "can0"
+  ],
+  "motors": [
+    {"interface": "can0", "subsystem": "right", "joint": "J1", "model": "DM8009", "command_id": "0x01", "response_id": "0x11", "topology_order": 1, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "right", "joint": "J2", "model": "DM8009", "command_id": "0x02", "response_id": "0x12", "topology_order": 2, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "right", "joint": "J3", "model": "DM4340", "command_id": "0x03", "response_id": "0x13", "topology_order": 3, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "right", "joint": "J4", "model": "DM4340", "command_id": "0x04", "response_id": "0x14", "topology_order": 4, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "right", "joint": "J5", "model": "DM4310", "command_id": "0x05", "response_id": "0x15", "topology_order": 5, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "right", "joint": "J6", "model": "DM4310", "command_id": "0x06", "response_id": "0x16", "topology_order": 6, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "right", "joint": "J7", "model": "DM4310", "command_id": "0x07", "response_id": "0x17", "topology_order": 7, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "right", "joint": "GRP", "model": "DM4310", "command_id": "0x08", "response_id": "0x18", "topology_order": 8, "modes": ["mit", "posforce"]}
+  ]
+}

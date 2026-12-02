@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "asset_id": "REPLACE-WITH-ASSET-ID",
+  "model": "OpenArm 1.0",
+  "revision": "v1-arm-only-draft-1",
+  "interfaces": [
+    "can0"
+  ],
+  "profile_source": {
+    "hardware": "https://docs.openarm.dev/1.0/hardware/bill-of-materials/procuring-components/",
+    "can_id_example": "https://docs.openarm.dev/setup/openarm-setup/run-demo/#configure-the-demo",
+    "verification_status": "Reference template. Verify interface, motor types, IDs and control modes against the individual asset."
+  },
+  "motors": [
+    {"interface": "can0", "subsystem": "arm", "joint": "J1", "model": "DM8009", "command_id": "0x01", "response_id": "0x11", "topology_order": 1, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "arm", "joint": "J2", "model": "DM8009", "command_id": "0x02", "response_id": "0x12", "topology_order": 2, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "arm", "joint": "J3", "model": "DM4340", "command_id": "0x03", "response_id": "0x13", "topology_order": 3, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "arm", "joint": "J4", "model": "DM4340", "command_id": "0x04", "response_id": "0x14", "topology_order": 4, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "arm", "joint": "J5", "model": "DM4310", "command_id": "0x05", "response_id": "0x15", "topology_order": 5, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "arm", "joint": "J6", "model": "DM4310", "command_id": "0x06", "response_id": "0x16", "topology_order": 6, "modes": ["mit"]},
+    {"interface": "can0", "subsystem": "arm", "joint": "J7", "model": "DM4310", "command_id": "0x07", "response_id": "0x17", "topology_order": 7, "modes": ["mit"]}
+  ]
+}

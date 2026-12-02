@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+captures/
+.DS_Store
+
+# Local asset settings and captures
+asset.json
+*.log
+!fixtures/*.log
+*.sqlite3*
+*.jsonl
+first-v1/
+demo-capture/
